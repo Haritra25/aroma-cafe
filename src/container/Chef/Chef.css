@@ -1,0 +1,55 @@
+.app__bg {
+  /* Matching the vintage brown palette from watermarked_img_1855657787004381077.png */
+  background: radial-gradient(circle, #b68d5d 0%, #8b5e3c 100%) !important;
+}
+
+/* Main Heading: Comfort In Every Sip */
+.app__wrapper_info h1.headtext__cormorant {
+  color: #3d251e !important; /* Deep Espresso */
+  /* If you want the same gradient as "Experience", use the code below instead: */
+  /* 
+  background: linear-gradient(90deg, #3d251e 0%, #a67c52 50%, #eddecb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; 
+  */
+}
+
+/* SubHeading: Barista's Note (target the p tag inside the component) */
+.app__wrapper_info .p__cormorant {
+  color: #5c3d2e !important; /* Rich Vintage Brown */
+  font-size: 42px;
+}
+
+.app__chef-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 5rem;
+}
+
+.app__chef-content_quote {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+}
+
+.app__chef-content_quote img {
+  width: 47px;
+  height: 40px;
+  margin: 0 1rem 1rem 0;
+  /* Tints the quote icon to match the brown theme */
+  filter: brightness(0) saturate(100%) invert(17%) sepia(13%) faturate(1324%)
+    hue-rotate(325deg) brightness(92%) contrast(89%);
+}
+
+/* Body Text & Quote Text */
+.app__chef-content p.p__opensans {
+  color: #2d2a29 !important; /* Dark Charcoal for maximum readability */
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+
+.app__chef-content_quote p {
+  font-style: italic;
+  margin-bottom: 0 !important; /* Align with the quote icon */
+}

@@ -1,0 +1,74 @@
+.app__newsletter {
+  width: 100%;
+  background: radial-gradient(circle, #b68d5d 0%, #8b5e3c 100%) !important;
+  padding: 100px 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app__newsletter-content {
+  width: 100%;
+  max-width: 1000px;
+  text-align: center;
+}
+
+.app__newsletter-subheading {
+  font-size: 35px;
+  color: #5c3d2e !important;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+.app__newsletter-heading {
+  font-size: 72px;
+  line-height: 90px;
+  color: #f5efdb;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+.app__newsletter-inputs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.app__newsletter-inputs input,
+.app__newsletter-inputs button {
+  width: 320px;
+  height: 50px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 0 15px;
+  border-radius: 8px;
+}
+
+.app__newsletter-inputs input {
+  background: #f5efdb;
+  color: #4b2e2b;
+}
+
+.app__newsletter-inputs input::placeholder {
+  color: #7a5c46;
+}
+
+.app__newsletter-inputs button {
+  background: #3d251e !important;
+  color: #fff !important;
+  border: 1px solid #2d1a15 !important;
+  transition: 0.3s ease !important;
+  border-radius: 4px !important;
+  padding: 0.75rem 2rem !important;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  /*font-weight: 700;
+  transition: 0.3s ease; */
+}
+
+.app__newsletter-inputs button:hover {
+  background: #b68d5d !important;
+  color: #3d251e !important;
+}

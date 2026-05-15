@@ -1,0 +1,76 @@
+#laurels {
+  background: #000000;
+  width: 100%;
+}
+
+/* 1. INCREASE SUBHEADING SIZE */
+
+#laurels .p__cormorant {
+  /* Increased from 34px to 42px for better hierarchy */
+  font-size: 35px !important;
+  color: rgb(111, 78, 55) !important; /* Vintage Gold matching the cup logo */
+  line-height: 50px !important;
+}
+
+/* Ensure the decorative spoon image scales with the text */
+#laurels .app__subheading img {
+  width: 65px;
+  margin-top: 10px;
+}
+
+.headtext__cormorant {
+  color: #f5efdb; /* Light cream for high contrast on black */
+  font-size: 72px !important;
+  margin-bottom: 2rem;
+  line-height: 90px;
+}
+
+.app__laurels_awards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.app__laurels_awards-card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  /* Dark brown cards to stand out from the black background */
+  background: #3d251e;
+  padding: 1.5rem;
+  border-radius: 20px;
+  border: 1px solid #d6b48a33;
+  transition: 0.3s ease;
+}
+
+.app__laurels_awards-card:hover {
+  transform: translateY(-5px);
+  background: #5c3d2e;
+  border-color: #d6b48a;
+}
+
+.app__laurels_awards-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 2px solid #d6b48a;
+}
+
+.app__laurels_awards-card_content p:first-child {
+  color: #f5efdb;
+  font-size: 26px; /* Adjusted slightly for better balance */
+  font-weight: 700;
+  line-height: 34px;
+}
+
+.app__wrapper_img img {
+  width: 450px;
+  height: 650px;
+  object-fit: cover;
+  border-radius: 25px;
+  /* Thin gold border to match image_84141f.jpg */
+  border: 2px solid #d6b48a;
+  box-shadow: 0 0 35px rgba(214, 180, 138, 0.15);
+}

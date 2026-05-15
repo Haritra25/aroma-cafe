@@ -1,0 +1,72 @@
+.app__specialMenu {
+  flex-direction: column;
+  /* Ensure background matches your dark theme for visibility */
+  background: #0c0a09;
+}
+
+.app__specialMenu-title {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* 1. "Crafted With Flavor & Passion" (Vintage Brown) */
+/* Assuming SubHeading renders a p or similar tag inside this div */
+.app__specialMenu-title p {
+  color: #8b5e3c !important;
+  font-size: 30px;
+  font-weight: 600;
+}
+.app__specialMenu-title img {
+  width: 10%;
+  margin-top: 1rem;
+}
+
+/* 2. "Brew & Bite Specials" (Lighter Brown/Tan) */
+.app__specialMenu-title h1.headtext__cormorant {
+  color: #d6b48a !important;
+  /* Removing aqua from your previous code */
+  -webkit-text-fill-color: #d6b48a !important;
+}
+
+.app__specialMenu-menu {
+  width: 100%;
+  margin: 2rem 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: row;
+}
+
+/* 3. "Signature Brews" & "Cafe Treats" (Lighter Brown shade) */
+.app__specialMenu-menu_heading {
+  font-family: var(--font-base);
+  font-weight: 600;
+  font-size: 45px;
+  line-height: 58.5px;
+  letter-spacing: 0.04em;
+  color: #d6b48a !important; /* Visible light brown */
+}
+
+.app__specialMenu-menu_brews,
+.app__specialMenu-menu_treats {
+  flex: 1;
+  width: 100%;
+  flex-direction: column;
+}
+
+.app__specialMenu-menu_img {
+  width: 410px;
+  margin: 0 2rem;
+}
+
+.app__specialMenu-menu_img img {
+  width: 100%;
+  height: auto;
+}
+
+.app__specialMenu_menu_items {
+  display: flex;
+  flex-direction: column;
+  margin: 2rem 0;
+  width: 100%;
+}

@@ -1,0 +1,98 @@
+.app__aboutus {
+  position: relative;
+  /* Matching the vintage brown palette */
+  background: radial-gradient(circle, #b68d5d 0%, #8b5e3c 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.headtext__cormorant {
+  font-family: var(--font-base);
+  font-weight: 700;
+  font-size: 64px;
+  text-transform: capitalize;
+
+  /* HIGH CONTRAST GRADIENT: Deep Espresso to Light Cream */
+  background: linear-gradient(90deg, #3d251e 0%, #a67c52 50%, #eddecb 100%);
+
+  /* Apply background to text */
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* Fallback color if gradient fails */
+  color: #3d251e;
+
+  /* Adds a shadow to prevent letters from blending into the background */
+  filter: drop-shadow(2px 2px 1px rgba(0, 0, 0, 0.2));
+
+  margin-bottom: 1rem;
+}
+
+.app__aboutus-content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+/* CENTER IMAGE */
+.app__aboutus-content_coffee {
+  margin: 2rem 4rem;
+}
+
+.app__aboutus-content_coffee img {
+  height: 800px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.1)) !important;
+}
+
+/* TEXT ALIGNMENT & SPACING */
+.app__aboutus-content_about {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  flex-direction: column;
+  text-align: right;
+}
+
+.app__aboutus-content_history {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  text-align: left;
+}
+
+.app__aboutus-content_about p,
+.app__aboutus-content_history p {
+  margin: 2rem 0;
+  color: #2d2a29 !important; /* Dark Charcoal for readability on tan background */
+  font-weight: 500;
+}
+
+/* BUTTONS */
+.about__btn-brown {
+  background: #3d251e !important;
+  color: #fff !important;
+  border: 1px solid #2d1a15 !important;
+  transition: 0.4s ease !important;
+  border-radius: 4px !important;
+  padding: 0.75rem 2rem !important;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.about__btn-brown:hover {
+  background: #b68d5d !important;
+  color: #3d251e !important;
+}
+
+/* SPOON FLIP */
+.app__aboutus-content_history .spoon__img {
+  transform: scaleX(-1);
+}
