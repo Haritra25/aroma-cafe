@@ -15,7 +15,7 @@ import award05 from "../assets/award05.png";
 import quote from "../assets/quote.png";
 import aroma from "../assets/aroma.png";
 
-export default {
+const images = {
   chef,
   gallery01,
   gallery02,
@@ -33,3 +33,5 @@ export default {
   quote,
   aroma,
 };
+
+export default images;

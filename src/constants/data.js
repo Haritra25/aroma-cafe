@@ -75,4 +75,5 @@ const awards = [
   },
 ];
 
-export default { brews, treats, awards };
+const data = { brews, treats, awards };
+export default data;
